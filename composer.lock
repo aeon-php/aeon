@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c24ae894686daf9ba91c967d9a1a6307",
+    "content-hash": "17946b9083901e968b76b18d43ee9209",
     "packages": [
         {
             "name": "azuyalabs/yasumi",
@@ -6338,12 +6338,12 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
+        "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
         "ext-json": "*",
         "ext-mbstring": "*"
     },
     "platform-dev": {
         "ext-bcmath": "*"
     },
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }

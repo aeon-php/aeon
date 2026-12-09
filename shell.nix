@@ -7,7 +7,9 @@
 
 let
     nixpkgs = fetchTarball {
-        url = if php-version == 8.5 then
+        url = if php-version == 8.6 then
+            "https://github.com/NixOS/nixpkgs/archive/f13cc2263db2091fb4650f8029eb334455cbde33.tar.gz"
+        else if php-version == 8.5 then
             "https://github.com/NixOS/nixpkgs/archive/refs/pull/422308/head.tar.gz"
         else
             "https://github.com/NixOS/nixpkgs/archive/66a437ebcf6160152336e801a7ec289ba2aba3c5.tar.gz";
@@ -25,6 +27,8 @@ let
         pkgs.php84
     else if php-version == 8.5 then
         pkgs.php85
+    else if php-version == 8.6 then
+        pkgs.php86
     else
         throw "Unknown php version ${php-version}";
 

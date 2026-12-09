@@ -117,6 +117,7 @@ jobs:
           - "8.3"
           - "8.4"
           - "8.5"
+          - "8.6"
         operating-system:
           - "ubuntu-latest"
 
@@ -145,6 +146,11 @@ jobs:
           key: "php-${{ matrix.php-version }}-${{ matrix.dependencies }}-composer-${{ hashFiles('**/composer.lock') }}"
           restore-keys: |
             php-${{ matrix.php-version }}-${{ matrix.dependencies }}-composer-
+
+      # flow-php/* (dev dependencies) do not allow PHP 8.6 yet, remove once they do.
+      - name: "Ignore PHP upper bound of dependencies"
+        if: ${{ matrix.php-version == '8.6' }}
+        run: echo "COMPOSER_IGNORE_PLATFORM_REQ=php+" >> $GITHUB_ENV
 
       - name: "Install lowest dependencies"
         if: ${{ matrix.dependencies == 'lowest' }}
