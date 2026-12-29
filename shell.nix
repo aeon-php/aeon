@@ -2,13 +2,13 @@
     php-version ? 8.3,
     with-blackfire ? false,
     with-xdebug ? false,
-    with-pcov ? !with-blackfire,
+    with-pcov ? !with-blackfire && php-version != 8.6,
 }:
 
 let
     nixpkgs = fetchTarball {
-        url = if php-version == 8.5 then
-            "https://github.com/NixOS/nixpkgs/archive/refs/pull/422308/head.tar.gz"
+        url = if php-version == 8.5 || php-version == 8.6 then
+            "https://github.com/NixOS/nixpkgs/archive/619c39f6eac5d1ed6b8f073a9414baf7034b2356.tar.gz"
         else
             "https://github.com/NixOS/nixpkgs/archive/66a437ebcf6160152336e801a7ec289ba2aba3c5.tar.gz";
     };
@@ -25,6 +25,8 @@ let
         pkgs.php84
     else if php-version == 8.5 then
         pkgs.php85
+    else if php-version == 8.6 then
+        pkgs.php86
     else
         throw "Unknown php version ${php-version}";
 
