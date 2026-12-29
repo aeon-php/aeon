@@ -18,6 +18,11 @@ updates:
           - dependency-name: "friendsofphp/php-cs-fixer"
 
     - package-ecosystem: "composer"
+      directory: "/tools/holidays"
+      schedule:
+          interval: "weekly"
+
+    - package-ecosystem: "composer"
       directory: "/tools/infection"
       schedule:
           interval: "weekly"

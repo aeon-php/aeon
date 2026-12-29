@@ -28,10 +28,6 @@
     },
     "require-dev": {
         "ext-bcmath": "*",
-        "flow-php/etl": "^0.31",
-        "flow-php/etl-adapter-http": "^0.31",
-        "flow-php/etl-adapter-json": "^0.31",
-        "google/apiclient": "^2.18",
         "phpbench/phpbench": "^1.2.6",
         "symfony/browser-kit": "^5.4.21 || ^6.4 || ^7.3 || ^8.0",
         "symfony/cache": "^5.4.21 || ^6.4 || ^7.3 || ^8.0",
@@ -116,6 +112,8 @@
         ],
         "monorepo:validate": "tools/monorepo/vendor/bin/monorepo-builder validate",
         "cs:php:fix": "tools/cs-fixer/vendor/bin/php-cs-fixer fix",
+        "holidays:install": "composer install --working-dir=./tools/holidays",
+        "holidays:update": "tools/holidays/bin/update.php",
         "post-install-cmd": [
             "@tools:install"
         ],
