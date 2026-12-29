@@ -1,4 +1,4 @@
-## [Unreleased] - 2026-07-17
+## [1.0.13] - 2026-12-29
 
 ### Added
 - [#415](https://github.com/aeon-php/aeon/pull/415) - **GoogleCalendarRegionalHolidays::withDatasetPath() method to support custom holidays data location** - [@norberttech](https://github.com/norberttech)
