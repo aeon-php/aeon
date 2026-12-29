@@ -2234,7 +2234,7 @@
     "capital": "Dakar",
     "currency": "XOF",
     "languages": "fr",
-    "googleHolidaysCalendarId": "{{ locale }}.sn#holiday@group.v.calendar.google.co"
+    "googleHolidaysCalendarId": "{{ locale }}.sn#holiday@group.v.calendar.google.com"
   },
   {
     "countryCode": "SO",
