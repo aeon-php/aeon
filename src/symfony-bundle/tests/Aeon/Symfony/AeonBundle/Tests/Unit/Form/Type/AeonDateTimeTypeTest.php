@@ -20,7 +20,7 @@ final class AeonDateTimeTypeTest extends TypeTestCase
             'input' => 'string',
         ]);
 
-        $form->submit('2010-06-02 03:04:00 UTC');
+        $form->submit('2010-06-02T03:04:00Z');
 
         $dateTime = DateTime::fromString('2010-06-02 03:04:00 UTC');
 
@@ -36,7 +36,7 @@ final class AeonDateTimeTypeTest extends TypeTestCase
             'data' => '2010-01-01 00:00:00',
         ]);
 
-        $form->submit('2010-06-02 03:04:00 UTC');
+        $form->submit('2010-06-02T03:04:00Z');
 
         $dateTime = DateTime::fromString('2010-06-02 03:04:00 UTC');
 
@@ -51,7 +51,7 @@ final class AeonDateTimeTypeTest extends TypeTestCase
             'input' => 'datetime',
         ]);
 
-        $form->submit('2010-06-02 03:04:00 UTC');
+        $form->submit('2010-06-02T03:04:00Z');
 
         $dateTime = DateTime::fromString('2010-06-02 03:04:00 UTC');
 
@@ -66,7 +66,7 @@ final class AeonDateTimeTypeTest extends TypeTestCase
             'input' => 'datetime_immutable',
         ]);
 
-        $form->submit('2010-06-02 03:04:00 UTC');
+        $form->submit('2010-06-02T03:04:00Z');
 
         $dateTime = DateTime::fromString('2010-06-02 03:04:00 UTC');
 
@@ -81,7 +81,7 @@ final class AeonDateTimeTypeTest extends TypeTestCase
             'input' => 'array',
         ]);
 
-        $form->submit('2010-06-02 03:04:00 UTC');
+        $form->submit('2010-06-02T03:04:00Z');
 
         $dateTime = DateTime::fromString('2010-06-02 03:04:00 UTC');
 
@@ -96,7 +96,7 @@ final class AeonDateTimeTypeTest extends TypeTestCase
             'input' => 'timestamp',
         ]);
 
-        $form->submit('2010-06-02 03:04:00 UTC');
+        $form->submit('2010-06-02T03:04:00Z');
 
         $dateTime = DateTime::fromString('2010-06-02 03:04:00 UTC');
 
@@ -112,7 +112,7 @@ final class AeonDateTimeTypeTest extends TypeTestCase
 
         $form->setData(DateTime::fromString('2020-01-01 00:00:00 UTC'));
 
-        $form->submit('2010-06-02 03:04:00 UTC');
+        $form->submit('2010-06-02T03:04:00Z');
 
         $dateTime = DateTime::fromString('2010-06-02 05:04:00 Europe/Warsaw');
 
@@ -140,7 +140,7 @@ final class AeonDateTimeTypeTest extends TypeTestCase
             'widget' => 'single_text',
         ]);
 
-        $form->submit('2010-06-02 03:04:00 UTC');
+        $form->submit('2010-06-02T03:04:00Z');
 
         $dateTime = DateTime::fromString('2010-06-02 03:04:00 UTC');
 

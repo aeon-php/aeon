@@ -1,0 +1,15 @@
+{
+  "name": "aeon-php/calendar-tools",
+  "description": "Aeon PHP Calendar - Tools",
+  "require-dev": {
+    "php": "~8.5.0 || ~8.6.0",
+    "flow-php/etl": "^0.49",
+    "flow-php/etl-adapter-http": "^0.49",
+    "flow-php/etl-adapter-json": "^0.49",
+    "nyholm/psr7": "^1.8",
+    "php-http/curl-client": "^2.3"
+  },
+  "config": {
+    "allow-plugins": false
+  }
+}
